@@ -1,6 +1,7 @@
 *
 !data/
 !data/**
+data/backup/
 !grp/
 !grp/**
 !_FinishList.txt
