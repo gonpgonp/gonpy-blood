@@ -13,7 +13,12 @@
 [CharaNo_002]
 	Name = CIEL
 	File1 = CIEL
-	File2 = 0
+	File2 = P_CIEL
+	
+	CharaNum1 = CIEL
+	CharaNum2 = P_CIEL
+	
+	TagType = 2
 
 [CharaNo_003]
 	Name = AKIHA
@@ -105,7 +110,12 @@
 [CharaNo_019]
 	Name = P_CIEL
 	File1 = P_CIEL
-	File2 = 0
+	File2 = CIEL
+	
+	CharaNum1 = P_CIEL
+	CharaNum2 = CIEL
+	
+	TagType = 2
 
 [CharaNo_020]
 	Name = NECO
